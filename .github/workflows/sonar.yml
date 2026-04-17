@@ -33,6 +33,6 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         run: |
           mvn sonar:sonar \
-            -Dsonar.projectKey=Wickramanayaka_258900X_Lab2_258900X \
-            -Dsonar.organization=Wickramanayaka_258900X \
+            -Dsonar.projectKey=wickramanayaka-258900x_lab2-258900x \
+            -Dsonar.organization=wickramanayaka-258900x \
             -Dsonar.host.url=https://sonarcloud.io
